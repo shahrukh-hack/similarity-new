@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-# ðŸ“„ Semantic Document Similarity Analyzer
+# Semantic Document Similarity Analyzer
 ### Automated Report Verification & Text Comparison Engine
 
 [![Author](https://img.shields.io/badge/Author-@shahrukh--hack-181717?style=flat-square&logo=github)](https://github.com/shahrukh-hack)
@@ -16,16 +16,16 @@ A high-performance **Semantic Document Similarity & Text Analysis Platform**. De
 
 ---
 
-## âš¡ Key Features
+## Key Features
 
-* ðŸ“‘ **Multi-Format Report Submission:** Upload or paste documents for immediate analysis.
-* ðŸ” **Semantic Text Comparison:** Computes lexical and semantic similarity matrices.
-* ðŸ“Š **Detailed Match Scoring:** Visual breakdown of overlapping paragraphs, phrases, and structures.
-* âš¡ **Instant Client-Side Processing:** Lightning-fast UI built on React and Vite.
+* **Multi-Format Report Submission:** Upload or paste documents for immediate analysis.
+* **Semantic Text Comparison:** Computes lexical and semantic similarity matrices.
+* **Detailed Match Scoring:** Visual breakdown of overlapping paragraphs, phrases, and structures.
+* **Instant Client-Side Processing:** Lightning-fast UI built on React and Vite.
 
 ---
 
-## ðŸ› ï¸ Tech Stack
+## Tech Stack
 
 * **Framework:** React 18, TypeScript
 * **Styling:** Tailwind CSS, PostCSS
@@ -34,7 +34,7 @@ A high-performance **Semantic Document Similarity & Text Analysis Platform**. De
 
 ---
 
-## ðŸš€ Quickstart
+## Quickstart
 
 ```bash
 git clone https://github.com/shahrukh-hack/similarity-new.git
@@ -45,6 +45,6 @@ npm run dev
 
 ---
 
-## ðŸ‘¨â€ðŸ’» Author
+## Author
 
-Created by **[Yogeshkumar Patel](https://github.com/shahrukh-hack)** â€¢ Adelaide, Australia ðŸ‡¦ðŸ‡º
+Created by **[Yogeshkumar Patel](https://github.com/shahrukh-hack)** • Adelaide, Australia 🇦🇺
